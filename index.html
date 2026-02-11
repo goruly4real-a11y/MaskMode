@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaskMode | Who are you behind the mask?</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="star-field" id="starField"></div>
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">MASKMODE</div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#download" class="btn btn-primary small">Get App</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="mask-container">
+                <span class="main-mask">🎭</span>
+            </div>
+            <h1 class="glitch-title" data-text="MASKMODE">MASKMODE</h1>
+            <p class="tagline">WHO ARE YOU BEHIND THE MASK?</p>
+            <div class="cta-buttons">
+                <a href="#download" class="btn btn-primary">Download App</a>
+                <a href="#features" class="btn btn-secondary">Explore Features</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">The Architecture of Plurality</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎭</div>
+                    <h3>Mystical Masks</h3>
+                    <p>Liquid identity. Choose from dozens of archetypes like Fire, Tech, or Void. Each mask evolves
+                        with you.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>Realms & Zones</h3>
+                    <p>Enter immersive social spaces. From Coding Hubs to Job Boards, find your tribe in specialized
+                        realms.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔗</div>
+                    <h3>The Bind System</h3>
+                    <p>Create deep mystical connections with others. As your interaction heat rises, your Bind flares
+                        brighter.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Pulse Engine</h3>
+                    <p>Loyalty rewarded. Maintain your daily pulse streak to unlock Active Mode and exclusive pfp
+                        transformations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Ascend Your Presence</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Weekly Pass</h3>
+                    <div class="price">$1<span>/week</span></div>
+                    <ul class="plan-features">
+                        <li>Access to Basic Masks</li>
+                        <li>Realm Participation</li>
+                        <li>Standard XP Gain</li>
+                    </ul>
+                    <a href="#download" class="btn btn-outline">Start Journey</a>
+                </div>
+                <div class="pricing-card highlighted">
+                    <div class="badge">Most Popular</div>
+                    <h3>Monthly Pro</h3>
+                    <div class="price">$4<span>/month</span></div>
+                    <ul class="plan-features">
+                        <li>Exclusive Pro Masks</li>
+                        <li>Double Pulse Rewards</li>
+                        <li>Priority Realm Creation</li>
+                        <li>Verified Pro Badge</li>
+                    </ul>
+                    <a href="#download" class="btn btn-primary">Unlock Pro</a>
+                </div>
+                <div class="pricing-card">
+                    <h3>Yearly Elite</h3>
+                    <div class="price">$40<span>/year</span></div>
+                    <ul class="plan-features">
+                        <li>Everything in Pro</li>
+                        <li>Early Access to Features</li>
+                        <li>Custom Sigil Editing</li>
+                        <li>2 Months FREE</li>
+                    </ul>
+                    <a href="#download" class="btn btn-outline">Become Elite</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <div class="logo">MASKMODE</div>
+                <p>© 2026 MaskMode. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple Starfield Generator
+        const starField = document.getElementById('starField');
+        for (let i = 0; i < 150; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            star.style.left = `${Math.random() * 100}%`;
+            star.style.top = `${Math.random() * 100}%`;
+            star.style.animationDelay = `${Math.random() * 5}s`;
+            star.style.opacity = Math.random();
+            starField.appendChild(star);
+        }
+    </script>
+</body>
+
+</html>
